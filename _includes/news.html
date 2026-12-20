@@ -1,0 +1,16 @@
+{% assign entries = news | strip | newline_to_br | split: '<br />' %}
+{% assign visible = 5 %}
+<div class="news-list">
+  {% for entry in entries %}
+    {% if forloop.index0 == visible %}
+      <details>
+        <summary aria-label="Older news"></summary>
+    {% endif %}
+    {% assign date = entry | strip | split: ' ' | first %}
+    <div class="news-item">
+      <span class="news-date">{{ date }}</span>
+      {{ entry | remove_first: date | strip | markdownify }}
+    </div>
+  {% endfor %}
+  {% if entries.size > visible %}</details>{% endif %}
+</div>

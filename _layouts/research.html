@@ -1,0 +1,30 @@
+---
+layout: compress
+---
+{% include base_path %}
+<!doctype html>
+<html lang="{{ site.locale | slice: 0,2 }}" class="no-js">
+  <head>
+    {% include head.html stylesheet="research" %}
+    {% include head/custom.html %}
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="wrap" aria-label="Main">
+        <a class="site-name" href="{{ base_path }}/">{{ site.title }}</a>
+        {% for link in site.data.navigation.main %}
+          <a href="{{ base_path }}{{ link.url }}"{% if page.url == link.url or page.redirect_from contains link.url %} aria-current="page"{% endif %}>{{ link.title }}</a>
+        {% endfor %}
+      </nav>
+    </header>
+    <div class="wrap columns">
+      <aside class="profile">
+        {% include author-profile.html %}
+      </aside>
+      <main class="{{ page.name | remove: '.md' }}">
+        {{ content }}
+      </main>
+    </div>
+    {% include analytics.html %}
+  </body>
+</html>

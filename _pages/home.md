@@ -1,5 +1,6 @@
 ---
 permalink: /
+layout: research
 excerpt: "About me"
 author_profile: true
 redirect_from: 
@@ -21,27 +22,31 @@ I received BS and MS in EE from SNU, advised by [Sunghyun Choi](https://sites.go
 
 ## News
 <!-- *  <sup><span style="color:red">New</span></sup>   -->
-[2026.11] Serving on the TPC for ACM MobiSys 2027.\
-[2026.10] Serving on the TPC for ACM HotMobile 2027.\
-[2026.07] Paper accepted to USENIX NSDI 2027.\
-[2026.07] Serving on the TPC for ACM MobiCom 2027.\
-[2026.05] Serving on the TPC for ACM SenSys 2027 and IEEE INFOCOM 2027.\
-[2026.03] Serving on the TPC for ACM MobiCom 2026 and ACM Multimedia 2026.\
-[2026.01] Co-chairing [NetAISys workshop](https://netaisys.github.io/) @ ACM MobiSys 2026.\
-[2026.01] Paper accepted to ICLR 2026.\
-[2025.12] Paper accepted to IEEE PerCom 2026.\
-[2025.12] Two papers accepted to IEEE INFOCOM 2026.\
-[2025.10] Serving on the TPC for ACM MobiSys 2026.\
-[2025.07] Paper accepted to USENIX NSDI 2026.\
-[2025.03] Paper accepted to ACM MobiSys 2025.\
-[2024.12] Paper accepted to IEEE INFOCOM 2025.\
-[2024.12] Paper accepted to NDSS 2025.\
-[2024.12] Paper accepted to ACM HotMobile 2025.\
-[2024.09] Paper accepted to IEEE TMC.\
-[2024.06] Paper accepted to ACM MobiCom 2024.\
-[2024.06] Paper accepted to ACM UIST 2024.\
-[2024.02] Nominated for ACM SIGMOBILE Doctoral Dissertation Award.\
+{% capture news %}
+[2026.11] Serving on the TPC for ACM MobiSys 2027.
+[2026.10] Serving on the TPC for ACM HotMobile 2027.
+[2026.07] Paper accepted to USENIX NSDI 2027.
+[2026.07] Serving on the TPC for ACM MobiCom 2027.
+[2026.05] Serving on the TPC for ACM SenSys 2027 and IEEE INFOCOM 2027.
+[2026.03] Serving on the TPC for ACM MobiCom 2026 and ACM Multimedia 2026.
+[2026.01] Co-chairing [NetAISys workshop](https://netaisys.github.io/) @ ACM MobiSys 2026.
+[2026.01] Paper accepted to ICLR 2026.
+[2025.12] Paper accepted to IEEE PerCom 2026.
+[2025.12] Two papers accepted to IEEE INFOCOM 2026.
+[2025.10] Serving on the TPC for ACM MobiSys 2026.
+[2025.07] Paper accepted to USENIX NSDI 2026.
+[2025.03] Paper accepted to ACM MobiSys 2025.
+[2024.12] Paper accepted to IEEE INFOCOM 2025.
+[2024.12] Paper accepted to NDSS 2025.
+[2024.12] Paper accepted to ACM HotMobile 2025.
+[2024.09] Paper accepted to IEEE TMC.
+[2024.06] Paper accepted to ACM MobiCom 2024.
+[2024.06] Paper accepted to ACM UIST 2024.
+[2024.02] Nominated for ACM SIGMOBILE Doctoral Dissertation Award.
 [2024.02] Awarded Best Dissertation Award from Dept. of CSE, SNU.
+{% endcapture %}
+{% include news.html %}
+
 <!-- * [2024.02] Awarded Sang Lyul Min Systems Research Fellowship 2024 from Dept. of CSE, SNU. \ -->
 <!-- * [2025.03] Paper accepted to IEEE Pervasive Computing 2025.\ -->
 <!-- * [2023.12] Joined Nokia Bell Labs, Cambridge, UK as research scientist. -->

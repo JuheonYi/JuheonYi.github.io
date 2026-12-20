@@ -146,6 +146,14 @@ exclude:
   - log
   - node_modules
   - package.json
+  # Keep the unused archive templates and offline generators out of the site.
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/page-archive.html
+  - _pages/tag-archive.html
+  - markdown_generator
+  - talkmap.ipynb
+  - talkmap.py
   - tmp
   - vendor
 keep_files:
