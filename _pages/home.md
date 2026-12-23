@@ -17,8 +17,11 @@ I am a senior researcher at Microsoft Research Asia. My research focuses on desi
 * Live video analytics on MEC and Open-RAN
 * Edge & networked AI systems for AR/VR/MR
 
-Prior to joining Microsoft, I was a research scientist at Nokia Bell Labs. I received PhD in CS from Seoul National University (SNU), Korea, advised by [Youngki Lee](http://youngkilee.blogspot.com/). [My thesis](https://juheonyi.github.io/files/thesis_juheon_yi.pdf) introduced edge-cloud cooperative platform for live video analytics apps, and was awarded the Best PhD Dissertation Award from the Department of CS, SNU. My PhD study was also supported by the [Microsoft Research PhD Fellowship](https://www.microsoft.com/en-us/research/academic-program/fellowships-microsoft-research-asia/#!fellows).
+Prior to joining Microsoft, I was a research scientist at Nokia Bell Labs. I received PhD in CS from Seoul National University (SNU), Korea, advised by [Youngki Lee](http://youngkilee.blogspot.com/). 
+My PhD study was supported by [Microsoft Research PhD Fellowship](https://www.microsoft.com/en-us/research/academic-program/fellowships-microsoft-research-asia/#!fellows).
 I received BS and MS in EE from SNU, advised by [Sunghyun Choi](https://sites.google.com/view/sunghyun-chois-home). 
+
+<!-- *[My thesis](https://juheonyi.github.io/files/thesis_juheon_yi.pdf) introduced edge-cloud cooperative platform for live video analytics apps, and was awarded the Best PhD Dissertation Award from the Department of CS, SNU. -->
 
 ## News
 <!-- *  <sup><span style="color:red">New</span></sup>   -->
